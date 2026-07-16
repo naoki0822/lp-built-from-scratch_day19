@@ -1,0 +1,718 @@
+@charset "utf-8";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Serif JP", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.text {
+  max-width: 600px;
+  text-align: center;
+}
+
+/* ヘッダー */
+
+.header_nav {
+  width: 100%;
+  height: 100px;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header_logo a {
+  font-size: 32px;
+  font-weight: bold;
+  margin-left: 32px;
+}
+
+.header_nav nav ul {
+  display: flex;
+  align-items: top;
+  justify-content: center;
+}
+
+.header_nav nav ul li{
+  font-size: 24px;
+}
+
+.header_nav nav ul .tel {
+  padding: 33px 24px;
+  background-color: #CBE5FF;
+}
+
+.header_nav nav ul .btn {
+  padding: 33px 17px;
+  background-color: #6EC1E4;
+}
+
+.header_nav nav ul .btn:hover {
+  color: #000;
+  background-color: rgba(110, 193, 238, 0.7);
+}
+
+.header_nav nav ul .icon {
+  padding: 25px;
+  background-color: #0152A4;
+}
+
+.header_nav nav ul .icon a img {
+  width: 50px;
+  height: 50px;
+}
+
+.fv {
+  padding: 120px 0;
+  background-image: url(img/34381199_s.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
+  width: 100%;
+  height: 800px;
+}
+
+.fv_text h2 {
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.fv_text p {
+  font-size: 36px;
+  font-weight: 400;
+}
+
+/* お悩み（共感） */
+
+.worry {
+  padding: 120px 0;
+  background-color: #CBE5FF;
+  position: relative;
+}
+
+.worry h2 {
+  font-size: 40px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.worry_text ul li {
+ font-size: 24px;
+ font-weight: 400;
+ margin-bottom: 40px;
+ padding-left: 44px;
+ position: relative;
+}
+
+.worry_text ul li:before {
+  content:"✅";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.worry_text ul li:last-child {
+  margin-bottom: 64px;
+}
+
+.worry p {
+  font-size: 40px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.worry img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 450px;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* 選ばれる理由 */
+
+.reason {
+  padding: 120px 0px;
+  background-color: #F5FAFF;
+}
+
+.reason h2 {
+  font-size: 40px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.reason ul li {
+ display: flex;
+ justify-content: space-between;
+ margin-bottom: 32px;
+}
+
+.reason ul li:last-child {
+  margin-bottom: 0px;
+}
+
+.reason ul li img {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.reason ul li h3 {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.reason ul li p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  width: 478px;
+}
+
+/* Before / After */
+
+.before_after {
+  padding: 120px 0;
+  background-color: #fff;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.before_after ul {
+  display: flex;
+  align-items: center;
+  gap: 240px;
+}
+
+.before_after ul li h3 {
+  font-size: 24px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.before_after_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.before_after ul li .dental {
+  width: 350px;
+  height: 150px;
+}
+
+.allow {
+  width: 24px;
+  text-align: center;
+}
+
+.before_after ul li .dental.img_top {
+  margin-bottom:32px;
+}
+
+.before_after ul li .dental.img_bottom {
+  margin-top:32px;
+  margin-bottom:32px;
+}
+
+.before_after ul li .before_after_p {
+  text-align: center;
+  font-size: 24px;
+}
+
+.before_after ul li .before_after_p .first {
+  margin-bottom: 32px;
+}
+
+/* 医師紹介 */
+
+.doctor {
+  padding: 120px 0;
+  background-color: #F5FAFF;
+}
+
+.doctor h2 {
+  font-size: 40px;
+  margin-bottom: 64px;
+}
+
+
+.doctor .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.doctor_img img {
+  width: 500px;
+  height: 400px;
+  margin-bottom: 36px;
+  object-fit: cover;
+}
+
+.doctor_img p {
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.doctor_comment {
+  margin-bottom: 16px;
+}
+
+.doctor_comment h3 {
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.doctor_comment p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.7;
+  width: 550px;
+}
+
+.docter_career h4 {
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.docter_career ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.docter_career ul li {
+  font-size: 16px;
+}
+
+/* 治療の流れ */
+
+.flow {
+  padding: 120px 0;
+  background-color: #fff;
+}
+
+.flow h2 {
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 64px;
+}
+
+.flow_items ul {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.flow_items ul li {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.flow_items ul li h3 {
+  font-size: 32px;
+  font-weight: 400;
+  margin-right: 16px;
+  width: 420px;
+}
+
+.flow_items ul li p {
+  width: 420px;
+  font-size: 24px;
+}
+
+.flow_items ul li img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* CTA */
+
+.cta {
+  padding: 120px 0;
+  background-color: #F5FAFF;
+  position: relative;
+}
+
+.cta .container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.cta h2 {
+  font-size: 40px;
+  font-weight: 400px;
+}
+
+.cta p {
+  font-size: 36px;
+  font-weight: 400px;
+  text-align: center;
+}
+
+.cta ul {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta ul .cta_tel {
+  font-size: 24px;
+  font-weight: 400;
+  padding: 33px 24px;
+  background-color: #CBE5FF;
+}
+
+.cta ul .cta_btn a {
+  font-size: 24px;
+  font-weight: 400;
+  padding: 33px 17px;
+  background-color: #6EC1E4;
+}
+
+.cta ul .cta_btn a:hover {
+  background-color: rgba(110, 193, 238, 0.7);
+}
+
+.cta img {
+  width: 350px;
+  height: 300px;
+  object-fit: cover;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+/* footer */
+
+footer {
+  padding: 100px 0;
+  background-color: #CACACA;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  text-align: center;
+}
+
+footer h1 a {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+footer ul {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+footer ul li {
+  font-size: 32px;
+  font-weight: 400;
+}
+
+footer p {
+  font-size: 16px;
+}
+
+/* SP */
+
+@media screen and (max-width: 768px) {
+
+  .container {
+  width: 90%;
+}
+
+  .header_nav {
+  width: 100%;
+  height: 100px;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+  .header_logo a {
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 16px;
+}
+
+.header_nav nav ul .tel {
+  display: none;
+}
+
+.header_nav nav ul .btn {
+  display: none;
+}
+
+.header_nav nav ul .icon {
+  padding: 22px;
+}
+
+.fv {
+  padding: 80px 0;
+  height: 500px;
+}
+
+.fv_text h2 {
+  font-size: 36px;
+}
+
+.fv_text p {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+/* お悩み（共感） */
+
+.worry {
+  padding: 80px 0;
+}
+
+.worry h2 {
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.worry_text ul li {
+ font-size: 16px;
+ margin-bottom: 24px;
+}
+
+
+.worry_text ul li:last-child {
+  margin-bottom: 32px;
+}
+
+.worry p {
+  font-size: 36px;
+}
+
+.worry img {
+  display: none;
+}
+
+/* 選ばれる理由 */
+
+.reason {
+  padding: 80px 0;
+}
+
+.reason h2 {
+  font-size: 32px;
+}
+
+.reason ul li {
+  flex-direction: column;
+}
+
+.reason ul li img {
+  width: 300px;
+  height: 150px;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin: 0 auto;
+}
+
+.reason ul li h3 {
+  font-size: 24px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.reason ul li p {
+  width: 200px;
+  margin: 0 auto;
+}
+
+/* Before / After */
+
+.before_after {
+  padding: 80px 0;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+.before_after ul {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.before_after ul li .dental {
+  width: 250px;
+  height: 100px;
+}
+
+/* 医師紹介 */
+
+.doctor {
+  padding: 80px 0;
+}
+
+.doctor h2 {
+  font-size: 32px;
+}
+
+.doctor .container {
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor_img img {
+  width: 300px;
+  height: 200px;
+  margin-bottom: 24px;
+}
+
+.doctor_img p {
+  font-size: 24px;
+}
+
+.doctor_comment h3 {
+  font-size: 24px;
+}
+
+.doctor_comment p {
+  font-size: 16px;
+  width: 300px;
+  margin: 0 auto;
+}
+
+.docter_career ul {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: center;
+}
+
+/* 治療の流れ */
+
+.flow {
+  padding: 80px 0;
+}
+
+.flow h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+.flow_items ul li {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.flow_items ul li h3 {
+  font-size: 24px;
+  width: 350px;
+  text-align: center;
+}
+
+.flow_items ul li p {
+  width: 300px;
+  font-size: 16px;
+  margin: 0 auto;
+}
+
+.flow_items ul li img {
+  width: 300px;
+  height: 150px;
+}
+
+/* CTA */
+
+.cta {
+  padding: 80px 0;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 32px;
+} 
+
+.cta p {
+  font-size: 24px;
+}
+
+.cta ul {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.cta img {
+  display: none;
+}
+
+/* footer */
+
+footer {
+  padding: 80px 0;
+  gap: 24px;
+}
+
+footer h1 a {
+  font-size: 24px;
+}
+
+footer ul {
+  gap: 24px;
+}
+
+footer ul li {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+footer p {
+  font-size: 8px;
+}
+
+}
